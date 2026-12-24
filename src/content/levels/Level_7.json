@@ -1,0 +1,64 @@
+{
+    "version": 6,
+    "levelId": 7,
+    "difficulty": 0,
+    "introduceMechanic": 0,
+    "moves": 25,
+    "coins": 15,
+    "targets": [
+        {
+            "type": 1,
+            "gemType": 1,
+            "gemSpecialType": 2,
+            "targetAmount": 17
+        },
+        {
+            "type": 2,
+            "gemType": 2,
+            "gemSpecialType": 3,
+            "targetAmount": 32
+        }
+    ],
+    "board": [
+        "YRYR.GBYR",
+        "RGBG.GRBB",
+        "YBRB.YRYY",
+        "RRYY.GBYR",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        "........."
+    ],
+    "obstacles": [
+        "....2....",
+        "....2....",
+        "....2....",
+        "....2....",
+        "222222222",
+        "gggg2gggg",
+        "gggg2gggg",
+        "gggg2gggg",
+        "gggg2gggg"
+    ],
+    "specials": [
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        "........."
+    ],
+    "spawn": {
+        "useWeights": true,
+        "red": 1,
+        "blue": 1,
+        "green": 1,
+        "yellow": 1,
+        "purple": 0,
+        "cascadeReduction": 65
+    }
+}
