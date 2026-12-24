@@ -39,7 +39,7 @@ Put files at these paths under `public/`, then rebuild. A missing file is hidden
 
 | Path | Format | Status |
 | --- | --- | --- |
-| `images/profile/profile.webp` | Portrait, 3:4, about 900x1200 | **Missing** |
+| `images/profile/profile.webp` | Portrait, 3:4, about 900x1200 | Present at 345x460, replace with a larger file |
 | `documents/Khanh-Unity-Developer-CV.pdf` | Final CV, phone number removed | **Missing** |
 | `videos/pirate-match/gameplay-trailer.mp4` | H.264; portrait footage is shown whole | **Missing** |
 | `images/pirate-match/cover.webp` | 16:9 key art, also the trailer poster | **Missing** |
